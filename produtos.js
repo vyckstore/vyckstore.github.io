@@ -228,15 +228,6 @@
       zoom: 1.3
     },
     {
-      nome: "Brinco Espada",
-      categoria: "Brincos",
-      preco: "R$ 20,00",
-      novidade: false,
-      imagem: "brincos/espada.jpg",
-      foco: "40% 50%", // "43% 18%",
-      zoom: 1.3
-    },
-    {
       nome: "Brinco Caveira Rubi",
       categoria: "Brincos",
       preco: "R$ 20,00",
