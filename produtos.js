@@ -324,14 +324,14 @@
       categoria: "Brincos",
       preco: "R$ 12,00",
       novidade: false,
-      imagem: "brincos/perolas.JPG"
+      imagem: "brincos/perolas.jpg"
     },
     {
       nome: "Brinco Cubo",
       categoria: "Brincos",
       preco: "R$ 10,00",
       novidade: false,
-      imagem: "brincos/cubo.JPG",
+      imagem: "brincos/cubo.jpg",
       foco: "40% 50%",          // opcional
       zoom: 1.3,                 // opcional (1 = normal; ex: 1.3 para ampliar)
       fundo: "#000" 
