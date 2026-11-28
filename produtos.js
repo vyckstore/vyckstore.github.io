@@ -296,7 +296,7 @@
       categoria: "Brincos",
       preco: "R$ 20,00",
       novidade: false,
-      imagem: "brincos/coracao.JPG",
+      imagem: "brincos/coracao.jpg",
       foco: "35% 50%",          // opcional
       zoom: 1.5
     },
@@ -305,7 +305,7 @@
       categoria: "Brincos",
       preco: "R$ 20,00",
       novidade: false,
-      imagem: "brincos/caveira.JPG",
+      imagem: "brincos/caveira.jpg",
       foco: "50% 30%",          // opcional
       zoom: 1.5,                 // opcional (1 = normal; ex: 1.3 para ampliar)
       fundo: "#000"
@@ -324,7 +324,9 @@
       categoria: "Brincos",
       preco: "R$ 12,00",
       novidade: false,
-      imagem: "brincos/perolas.jpg"
+      imagem: "brincos/perolas.jpg",
+      foco: "50% 50%",
+      zoom: 1.5
     },
     {
       nome: "Brinco Cubo",
