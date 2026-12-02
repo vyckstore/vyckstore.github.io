@@ -124,14 +124,6 @@
       novidade: false,
       imagem: "colares/colar-borboleta-cravejada2.jpg"
     },
-
-    {
-      nome: "Conjunto Lua Cheia",
-      categoria: "Colares",
-      preco: "R$ 50,00",
-      novidade: false,
-      imagem: "colares/colar-conjunto-perolado.jpg"
-    },
     {
       nome: "Colar Fio de Prata",
       categoria: "Colares",
@@ -161,13 +153,6 @@
       preco: "R$ 36,00",
       novidade: false,
       imagem: "colares/colar-gargantilha-borboletas.jpg"
-    },
-    {
-      nome: "Colar Pérolado",
-      categoria: "Colares",
-      preco: "R$ 30,00",
-      novidade: false,
-      imagem: "colares/colar-perolas.jpg"
     },
     {
       nome: "Colar Pérola Solitária",
@@ -208,15 +193,6 @@
       imagem: "brincos/cruz.jpg",
       foco: "50% 50%", // "43% 18%",
       zoom: 1.3
-    },
-    {
-      nome: "Brinco Cruz com Pedra Rubi",
-      categoria: "Brincos",
-      preco: "R$ 20,00",
-      novidade: false,
-      imagem: "brincos/cruz-de-rubi.jpg",
-      foco: "40% 70%", // "43% 18%",
-      zoom: 1.2
     },
     {
       nome: "Brinco Aranha com Pedra Rubi",
@@ -262,15 +238,6 @@
       imagem: "brincos/aranha-rubi.jpg",
       foco: "40% 45%", // "43% 18%",
       zoom: 1.3
-    },
-    {
-      nome: "Brinco Asa de Morcego",
-      categoria: "Brincos",
-      preco: "R$ 20,00",
-      novidade: false,
-      imagem: "brincos/asa-de-morcego.jpg",
-      foco: "40% 35%", // "43% 18%",
-      zoom: 1.5
     },
     {
       nome: "Brinco Farpado",
